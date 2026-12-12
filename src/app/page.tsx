@@ -11,6 +11,14 @@ import PartnersSection from "@/components/PartnersSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 import { getHomePageContent } from "@/sanity/queries";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  other: {
+    "business-profile-verification":
+      "_oaQP3Oqc2ukGbXIkTBmpOTflcRZZE8d5WLwTqpr2qs",
+  },
+};
 
 export default async function Home() {
   const { hero, testimonials } = await getHomePageContent();
