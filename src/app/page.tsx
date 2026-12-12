@@ -11,20 +11,16 @@ import PartnersSection from "@/components/PartnersSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 import { getHomePageContent } from "@/sanity/queries";
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  other: {
-    "business-profile-verification":
-      "_oaQP3Oqc2ukGbXIkTBmpOTflcRZZE8d5WLwTqpr2qs",
-  },
-};
 
 export default async function Home() {
   const { hero, testimonials } = await getHomePageContent();
 
   return (
     <>
+      <meta
+        name="business-profile-verification"
+        content="_oaQP3Oqc2ukGbXIkTBmpOTflcRZZE8d5WLwTqpr2qs"
+      />
       <Navbar />
       <Hero
         heading={hero?.heading}
