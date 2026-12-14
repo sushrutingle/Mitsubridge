@@ -17,10 +17,7 @@ export default async function Home() {
 
   return (
     <>
-      <meta
-        name="business-profile-verification"
-        content="_oaQP3Oqc2ukGbXIkTBmpOTflcRZZE8d5WLwTqpr2qs"
-      />
+      <meta name="business-profile-verification" content="OClbQojbTtfYcw12V3xQCGIc_olj-c4hAVOY0G59Dbk"/>
       <Navbar />
       <Hero
         heading={hero?.heading}
